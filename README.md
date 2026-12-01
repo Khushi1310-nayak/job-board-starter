@@ -48,6 +48,6 @@ Next, I would add a small browser-level test for the save and remove buttons.
 
 ## Tool assistance
 
-I specified the saved-job storage, API, page controls and reviewed the result. OpenAI Codex assisted
-with the tests, and README update. I ran
-`npm test` and all tests pass.
+I specified the saved-jobs feature and reviewed the result. OpenAI Codex assisted
+with implementation, tests, and README editing. I ran `npm test` and all tests
+pass.
